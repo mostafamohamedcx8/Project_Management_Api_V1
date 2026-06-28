@@ -1,0 +1,492 @@
+{
+  "info": {
+    "_postman_id": "4592f15c-9f2d-4925-ae35-b0c0a4f49dd4",
+    "name": "Project_Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "34507712",
+    "_collection_link": "https://go.postman.co/collection/34507712-4592f15c-9f2d-4925-ae35-b0c0a4f49dd4?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "SignUp",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTA5MTEwZjI5ODJhNzk0ZjczYzQ4MGYiLCJpYXQiOjE3ODIzMjkwODAsImV4cCI6MTc5MDEwNTA4MH0.LrDSv76byibT8FMFUpJ2jH4TQjaXAgy-BRo0eBJFveg",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\":\"68a9b5a6@emailax.pro\",\r\n    \"name\":\"Mostafa Mohamed\",\r\n    \"password\": \"123456\",\r\n    \"passwordConfirm\":\"123456\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/auth/signup",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "signup"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTA5MTEwZjI5ODJhNzk0ZjczYzQ4MGYiLCJpYXQiOjE3ODIzMjkwODAsImV4cCI6MTc5MDEwNTA4MH0.LrDSv76byibT8FMFUpJ2jH4TQjaXAgy-BRo0eBJFveg",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\":\"68a9b5a615@emailax.pro\",\r\n    \"password\": \"123456\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "project",
+      "item": [
+        {
+          "name": "create project",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwYTM3NDdlNDI4MDllN2U5M2NiODciLCJpYXQiOjE3ODI2MjEyOTYsImV4cCI6MTc5MDM5NzI5Nn0.1T6XJKtx6f8CtBkbUgDF0XIk_aHjbmq_Oce7HyLpt_E",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Build Task Management System\",\r\n  \"description\": \"This project aims to build a robust RESTful API using Node.js and MongoDB.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/projects",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "projects"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Project",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwYTM3NDdlNDI4MDllN2U5M2NiODciLCJpYXQiOjE3ODI2MjEyOTYsImV4cCI6MTc5MDM5NzI5Nn0.1T6XJKtx6f8CtBkbUgDF0XIk_aHjbmq_Oce7HyLpt_E",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Build Task Management System\",\r\n  \"description\": \"This project aims to build a robust RESTful API using Node.js and MongoDB.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/projects",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "projects"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Specific Project",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwYTM3NDdlNDI4MDllN2U5M2NiODciLCJpYXQiOjE3ODI2MjEyOTYsImV4cCI6MTc5MDM5NzI5Nn0.1T6XJKtx6f8CtBkbUgDF0XIk_aHjbmq_Oce7HyLpt_E",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Build Task Management System\",\r\n  \"description\": \"This project aims to build a robust RESTful API using Node.js and MongoDB.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/projects/6a40b235c6e3621b23978406",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "projects",
+                "6a40b235c6e3621b23978406"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Specific Project",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwYTM3NDdlNDI4MDllN2U5M2NiODciLCJpYXQiOjE3ODI2MjEyOTYsImV4cCI6MTc5MDM5NzI5Nn0.1T6XJKtx6f8CtBkbUgDF0XIk_aHjbmq_Oce7HyLpt_E",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Build Task Management System\",\r\n  \"description\": \"This project aims to build a robust RESTful API using Node.js and MongoDB.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/projects/6a40b235c6e3621b23978406",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "projects",
+                "6a40b235c6e3621b23978406"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Specific Project",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwYTM3NDdlNDI4MDllN2U5M2NiODciLCJpYXQiOjE3ODI2MjEyOTYsImV4cCI6MTc5MDM5NzI5Nn0.1T6XJKtx6f8CtBkbUgDF0XIk_aHjbmq_Oce7HyLpt_E",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Build Task Management system\",\r\n  \"description\": \"This project aims to build a robust RESTful API using Node.js and MongoDB.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/projects/6a40b36ee6fa4a92758f3266",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "projects",
+                "6a40b36ee6fa4a92758f3266"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "task",
+      "item": [
+        {
+          "name": "create task",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwYTM3NDdlNDI4MDllN2U5M2NiODciLCJpYXQiOjE3ODI2MjEyOTYsImV4cCI6MTc5MDM5NzI5Nn0.1T6XJKtx6f8CtBkbUgDF0XIk_aHjbmq_Oce7HyLpt_E",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Design Database Schema\",\r\n  \"description\": \"Create schemas for Users, Projects, and Tasks with proper relations.\",\r\n  \"status\": \"In Progress\",\r\n  \"priority\": \"High\",\r\n  \"dueDate\": \"2026-07-05\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/projects/6a40b36ee6fa4a92758f3266/tasks",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "projects",
+                "6a40b36ee6fa4a92758f3266",
+                "tasks"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get All Tasks",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwYTM3NDdlNDI4MDllN2U5M2NiODciLCJpYXQiOjE3ODI2MjEyOTYsImV4cCI6MTc5MDM5NzI5Nn0.1T6XJKtx6f8CtBkbUgDF0XIk_aHjbmq_Oce7HyLpt_E",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Build Task Management System\",\r\n  \"description\": \"This project aims to build a robust RESTful API using Node.js and MongoDB.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/projects/6a40b36ee6fa4a92758f3266/tasks?priority=High&status=In Progress",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "projects",
+                "6a40b36ee6fa4a92758f3266",
+                "tasks"
+              ],
+              "query": [
+                {
+                  "key": "priority",
+                  "value": "High"
+                },
+                {
+                  "key": "status",
+                  "value": "In Progress"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Specific Task",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwYTM3NDdlNDI4MDllN2U5M2NiODciLCJpYXQiOjE3ODI2MjEyOTYsImV4cCI6MTc5MDM5NzI5Nn0.1T6XJKtx6f8CtBkbUgDF0XIk_aHjbmq_Oce7HyLpt_E",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Build Task Management System\",\r\n  \"description\": \"This project aims to build a robust RESTful API using Node.js and MongoDB.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/tasks/6a40bb6dd0dac1d56f49a8ac",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "tasks",
+                "6a40bb6dd0dac1d56f49a8ac"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Specific Task",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwYTM3NDdlNDI4MDllN2U5M2NiODciLCJpYXQiOjE3ODI2MjEyOTYsImV4cCI6MTc5MDM5NzI5Nn0.1T6XJKtx6f8CtBkbUgDF0XIk_aHjbmq_Oce7HyLpt_E",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Build Task Management System\",\r\n  \"description\": \"This project aims to build a robust RESTful API using Node.js and MongoDB.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/tasks/6a40bb6dd0dac1d56f49a8ac",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "tasks",
+                "6a40bb6dd0dac1d56f49a8ac"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Specific task",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTQwYTM3NDdlNDI4MDllN2U5M2NiODciLCJpYXQiOjE3ODI2MjEyOTYsImV4cCI6MTc5MDM5NzI5Nn0.1T6XJKtx6f8CtBkbUgDF0XIk_aHjbmq_Oce7HyLpt_E",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Create API\",\r\n  \"description\": \"This project aims to build a robust RESTful API using Node.js and MongoDB.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/tasks/6a40bac4d0dac1d56f49a8ab",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "tasks",
+                "6a40bac4d0dac1d56f49a8ab"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
